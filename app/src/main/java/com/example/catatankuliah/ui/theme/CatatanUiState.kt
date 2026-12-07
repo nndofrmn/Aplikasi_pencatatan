@@ -7,5 +7,11 @@ data class CatatanUiState(
     val judulInput: String = "",
     val isiInput: String = "",
     val sedangMemuat: Boolean = true,
-    val pesan: String? = null
-)
+    val pesan: String? = null,
+    val catatanYangDiedit: Catatan? = null,
+    val namaInput: String = "",
+    val namaTersimpan: String = "",
+    val tampilkanIsi: Boolean = true
+) {
+    val sedangMengedit: Boolean get() = catatanYangDiedit != null
+}
